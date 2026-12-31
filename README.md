@@ -1,12 +1,12 @@
 # Just AWALA — Portfolio
 
-Portfolio personnel de Just AWALA, conçu en HTML, CSS et JavaScript vanilla.
+Portfolio personnel de Just AWALA, conçu en HTML, CSS et JavaScript vanilla. L'identité affichée sur le site est « Just AWALA ».
 
 ## Aperçu
 
 - Site multipage : accueil, profil, projets, certifications et contact.
 - Interface bilingue français / anglais.
-- Thème clair / sombre mémorisé localement.
+- Thème clair / sombre mémorisé localement.\n- Animations éditoriales discrètes : révélations au défilement, micro-interactions, mouvement orbital et bandeau animé.\n- Barre de progression de lecture et prise en charge de `prefers-reduced-motion`.
 - Navigation responsive, sans framework ni dépendance JavaScript.
 - Présentation de projets publics et accès direct aux quatre certificats PDF.
 
