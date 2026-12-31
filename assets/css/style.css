@@ -44,3 +44,7 @@ html{scroll-padding-top:90px}
   *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .reveal{opacity:1;transform:none}
 }
+
+.footer-contacts{display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap}
+.footer-contacts a{white-space:nowrap}
+@media(max-width:650px){.footer-contacts{gap:.8rem}.footer-contacts a{font-size:.78rem}}
